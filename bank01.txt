@@ -1,5 +1,6 @@
 001|Italo 4 You|http://s0.radiohost.pl:8018/stream
 002|Top 80|https://top80.pl:8000/listen.mp3
+003|ZyRadio|https://radio.hszyr.space/ 
 008|Radio MBOX|http://panel.radiombox.pl/radio/8040/GoldHits320kbps
 009|Radio Mirage|http://s0.radiohost.pl:9569/;
 010|Radio 90|https://srv0.streamradiowy.eu/radio90
