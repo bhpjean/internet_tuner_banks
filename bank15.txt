@@ -3,6 +3,15 @@
 3|World Eclectic Mix|http://stream.radioparadise.com/eclectic-flac
 4|Rock Mix|http://stream.radioparadise.com/rock-flac
 5|Mellow Mix|http://stream.radioparadise.com/mellow-flac
+6|Joyhits|https://joyhits.online/joyhits.flac.ogg
+7|Opensky|https://audio.opensky.radio:8082/flac?_res_tag_=audio
+8|BDPST ROCK|http://s2.audiostream.hu:8091/bdpstrock_FLAC
+9|EasyRadio|https://c30.radioboss.fm:8758/live
+10|The Cheese|https://station.thecheese.co.nz/listen/the_cheese/flac
+11|Solid Cast|https://stream.solid-software.net/flac
+12|Sing Sing|http://stream.sing-sing-bis.org:8000/singsingFlac
+13|Paradise Rock|https://stream.radioparadise.com/rock-flac
+14|Radio Blues|https://audio-edge-jfbmv.sin.d.radiomast.io/radioblues-flac?t=nightvision%3Fs%3D88baf5be-4b2d-416a-afc6-b0d9be7c9f1e&cachebuster=5213503296919065
 6|Test Stereo|http://jeansoft.zapto.org/download/test/test_stereo.mp3
 6|TEST LUBARTOW|http://jeansoft.zapto.org/download/test/lubartow.mp3
 7|Kaseta Diora|http://jeansoft.zapto.org/download/test/kaseta_demonstracyjna_diora.mp3
