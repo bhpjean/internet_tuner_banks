@@ -12,16 +12,17 @@
 12|Sing Sing|http://stream.sing-sing-bis.org:8000/singsingFlac
 13|Paradise Rock|https://stream.radioparadise.com/rock-flac
 14|Radio Blues|https://audio-edge-jfbmv.sin.d.radiomast.io/radioblues-flac?t=nightvision%3Fs%3D88baf5be-4b2d-416a-afc6-b0d9be7c9f1e&cachebuster=5213503296919065
-6|Test Stereo|http://jeansoft.zapto.org/download/test/test_stereo.mp3
-6|TEST LUBARTOW|http://jeansoft.zapto.org/download/test/lubartow.mp3
-7|Kaseta Diora|http://jeansoft.zapto.org/download/test/kaseta_demonstracyjna_diora.mp3
-8|LUBARTOW|http://jeansoft.zapto.org/download/test/lubartow_2.flac
-9|TEST ZRK|http://jeansoft.zapto.org/download/test/zrk.mp3
-10|Demo Adam Smialek FLAC|http://jeansoft.zapto.org/download/test/Kaseta_Demonstracyjna_Adam_Smialek.flac
-11|Demo Adam Smialek MP3|http://jeansoft.zapto.org/download/test/Kaseta_Demonstracyjna_Adam_Smialek.mp3
-12|Kid Francescoli|http://jeansoft.zapto.org/download/test/Kid Francescoli.wav
-13|AACPLUS|http://online.rockarsenal.ru:8000/rockarsenal_aacplus
-14|TEST TON_1.0.mp3|http://jeansoft.zapto.org/download/test/Testton_1.0.mp3
-15|TEST 14khz|http://jeansoft.zapto.org/download/test/14kHz.mp3
-16|TEST 18khz|http://jeansoft.zapto.org/download/test/18khz.wav
-17|TEST 20Hz_20kHz|http://jeansoft.zapto.org/download/test/20Hz_20kHz.wav
+15|ZyRadio|https://radio.hszyr.space/ 
+16|Test Stereo|http://jeansoft.zapto.org/download/test/test_stereo.mp3
+17|TEST LUBARTOW|http://jeansoft.zapto.org/download/test/lubartow.mp3
+18|Kaseta Diora|http://jeansoft.zapto.org/download/test/kaseta_demonstracyjna_diora.mp3
+19|LUBARTOW|http://jeansoft.zapto.org/download/test/lubartow_2.flac
+20|TEST ZRK|http://jeansoft.zapto.org/download/test/zrk.mp3
+21|Demo Adam Smialek FLAC|http://jeansoft.zapto.org/download/test/Kaseta_Demonstracyjna_Adam_Smialek.flac
+22|Demo Adam Smialek MP3|http://jeansoft.zapto.org/download/test/Kaseta_Demonstracyjna_Adam_Smialek.mp3
+23|Kid Francescoli|http://jeansoft.zapto.org/download/test/Kid Francescoli.wav
+24|AACPLUS|http://online.rockarsenal.ru:8000/rockarsenal_aacplus
+25|TEST TON_1.0.mp3|http://jeansoft.zapto.org/download/test/Testton_1.0.mp3
+26|TEST 14khz|http://jeansoft.zapto.org/download/test/14kHz.mp3
+27|TEST 18khz|http://jeansoft.zapto.org/download/test/18khz.wav
+28|TEST 20Hz_20kHz|http://jeansoft.zapto.org/download/test/20Hz_20kHz.wav
